@@ -13,10 +13,10 @@ kitchen ticket and prints the bill. Prices are in Omani rial (OMR).
 
 | Part | Topic | Student |
 |---|---|---|
-| 1 | Menu using a dictionary | Mulham |
+| 1 | Menu using a dictionary | Mulhem |
 | 2 | Customer orders using lists | Hamad |
-| 3 | String operations for order customization | Mulham |
-| 4 | Bill summary using a tuple | Sayd |
+| 3 | String operations for order customization | Mulhem |
+| 4 | Bill summary using a tuple | Azd |
 
 Each part uses the results of the part before it, so the cells must run in
 order from top to bottom.
